@@ -1,0 +1,7 @@
+Low Poly Wash Moving Head by CN Entertainment
+https://sketchfab.com/3d-models/low-poly-wash-moving-head-0c87b5fe159f42be8af7c0f0a5b714dd
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The stage reuses the head and LED meshes without their floor stands,
+rotates and scales them, and replaces the materials with white light and bloom.

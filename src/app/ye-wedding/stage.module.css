@@ -1,0 +1,72 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse 22vh 60% at 50% 35%, #272320, #040404);
+  color: #fff;
+  font-family: var(--font-geist-mono), monospace;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.projects {
+  position: absolute;
+  /* Keep the last link just above the tabletop at 65% of the viewport. */
+  bottom: calc(35% + max(5px, 0.85dvh));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(11px, 1.3dvh, 14px);
+}
+
+.projects a {
+  display: flex;
+  align-items: center;
+  line-height: 1.4;
+  min-height: max(18px, 1.4em);
+  padding-inline: 0.6em;
+  text-decoration: none;
+  color: #c5c2bf;
+}
+
+.footer,
+.footer nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer {
+  position: absolute;
+  inset: auto 0 0;
+  padding-bottom: calc(clamp(4px, 1.25dvh, 16px) + env(safe-area-inset-bottom));
+  gap: clamp(7px, 2vw, 12px);
+  color: #b3afab;
+  font-size: clamp(11px, 1.3dvh, 13px);
+}
+
+.footer nav {
+  gap: 2px;
+}
+
+.footer a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 44px;
+  color: #999693;
+}
+
+.stage a {
+  transition: color 0.2s;
+}
+
+.stage a:hover,
+.stage a:focus-visible {
+  color: white;
+}
